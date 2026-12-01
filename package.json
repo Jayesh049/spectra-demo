@@ -2,6 +2,12 @@
   "name": "vulnerable-mern-sample",
   "version": "1.0.0",
   "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
   "dependencies": {
     "express": "^4.21.0",
     "mongoose": "^8.0.0",
