@@ -2,9 +2,9 @@ import React from 'react';
 
 // INTENTIONALLY VULNERABLE — XSS via dangerouslySetInnerHTML
 export function Comment({ html }) {
-  return <div dangerouslySetInnerHTML={{ __html: html }} />;
+  return <div>{String(html ?? '')}</div>;
 }
 
 export function Profile({ bio }) {
-  return <section dangerouslySetInnerHTML={{ __html: bio }}></section>;
+  return <section>{String(bio ?? '')}</section>;
 }
